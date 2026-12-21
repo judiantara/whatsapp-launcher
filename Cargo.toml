@@ -1,0 +1,11 @@
+[package]
+name = "whatsapp-launcher"
+description = "Open whatsapp web in dedicated ungoogled-chromium profile"
+repository = "https://github.com/judiantara/whatsapp-launcher"
+version = "1.0.5"
+edition = "2021"
+publish = false
+license-file = "LICENSE"
+
+[dependencies]
+directories = "6.0.0"
